@@ -1,0 +1,4 @@
+(version 1)
+(rule "USB-C socket, maker's pad pattern"
+  (condition "(A.memberOfFootprint('J7') && B.memberOfFootprint('J7')) || (A.memberOfFootprint('J10') && B.memberOfFootprint('J10'))")
+  (constraint hole_clearance (min 0.19mm)))

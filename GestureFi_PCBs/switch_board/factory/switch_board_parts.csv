@@ -1,0 +1,6 @@
+"Ref","Qty per board","Value","MPN","Manufacturer","Footprint","Note"
+"C1","1","10pF C0G","","","Capacitor_SMD:C_0402_1005Metric",""
+"D1,D2","2","SMP1345-079LF","SMP1345-079LF","Skyworks","Diode_SMD:D_SOD-523","SC-79 package, cathode marked"
+"J1","1","BIAS","","","Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical","Solder the two bias wires here, or fit a 2-pin header"
+"L1,L2","2","27nH","LQW15AN27NJ00D","Murata","Inductor_SMD:L_0402_1005Metric",""
+"SN1,SN2","2","Snap 7mm","","","gesturefi:Snap_Sew-on_7mm","Sew-on metal snap up to 7 mm, soldered to the back"

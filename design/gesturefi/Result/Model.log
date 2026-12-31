@@ -1,0 +1,160 @@
+31/Dec/2026 12:37:12  Defined reference frequency for open boundary condition (4 GHz) is larger than
+                      the lowest relevant system frequency (monitor at 2.4 GHz).
+                      Please check open boundary settings to ensure accurate monitor results for the
+                      lowest frequency of interest.
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:37:13  The following farfield monitor(s) have been adjusted to model box [-43.5111,
+                      40.5092, -60.5089, 60.5089, -0.609048, 10.509].
+                        farfield (f=2.40), farfield (f=2.44), farfield (f=2.48), farfield (f=5.2)
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:37:14  
+                      Solver started at: 12:37 PM Thursday, 31. December 2026 (India Standard Time)
+                      
+                        Module:  Time Domain: S-Parameter (Win 64)
+                        Version: 2019.0 Release from 2018-09-20 (change 633648)
+                      
+
+                      ------------------------------------------------------------------------------
+
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:37:14  ======================================================================
+                       Solver cycle: 1
+                      ======================================================================
+                      
+                      Stimulation at discrete port 1 
+                      
+                      
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:37:14  Units settings: 
+                      
+                        Dimensions: mm
+                        Frequency:  GHz
+                        Time:       ns
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:37:50  The following discrete edge port is connected to metal material:
+                      	1
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:37:50  The following lumped edge elements are connected to metal material:
+                      	D1a, D1b, D2a, D2b
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:37:50  Mesh statistics:
+                      
+                         Hexahedral mesh type: PBA [Version: default]
+                      
+                         Parallelization type: domain decomposition
+                            Number of parallel working threads: 4
+                            Number of calculation domains used: 4
+                      
+                         Used point accuracy enhancement value: 0.00%.
+                         PBA fill limit: 93.59% (inverse)
+31/Dec/2026 12:37:33     current system memory usage reached 80%
+31/Dec/2026 12:37:34     current system memory usage reached 80%
+
+31/Dec/2026 12:37:53  Boundary conditions: 
+                      
+                        YZsymmetry: none
+                        XZsymmetry: none
+                        XYsymmetry: none
+                      
+                        Xmin: expanded open, 4 Layer, depth 12.0396 mm
+                        Xmax: expanded open, 4 Layer, depth 11.6922 mm
+                      
+                        Ymin: expanded open, 4 Layer, depth 11.6289 mm
+                        Ymax: expanded open, 4 Layer, depth 11.6289 mm
+                      
+                        Zmin: expanded open, 4 Layer, depth 11.6619 mm
+                        Zmax: expanded open, 4 Layer, depth 11.6619 mm
+                      
+                        PML-Type: Convolution PML
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:37:53  Frequency settings: 
+                      
+                        Fmin:         1.5
+                        Fmax:         6.5
+                        Nfsteps(lin): 1001
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:37:53  Port: 1
+                      
+31/Dec/2026 12:37:53    Discrete element, reference impedance = 50 Ohm
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:37:54  Field update statistics:
+                      
+                        Number of components in total: 	2790697
+                        Number of disp. elements:		198694
+                      
+                      Subcycling state:      Automatically deactivated
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:44:40  
+                      --------------------------------------------------------------------------------
+31/Dec/2026 12:44:40  Steady state energy criterion met, solver finished successfully.
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:44:40  Frequency domain results normalized to default signal.
+                      
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:44:40  
+                        ----------------------------------------------------------------------------
+                                            Peak memory used (kB)         Free physical memory (kB) 
+                                                                          At begin     Minimum      
+                        ----------------------------------------------------------------------------
+                        CAD preparation     25224                         4431516      4431516      
+                        Matrices calc.      570312                        4420898      3585937      
+                        Solver run total    155120                        4470484      2791280      
+                        ----------------------------------------------------------------------------
+                      
+                      --------------------------------------------------------------------------------
+                      Solver Statistics:
+                      
+                        Hardware:
+                           Computer name:                 	DESKTOP-JDOUTPO 
+                      
+                           Number of CPU threads:               8
+                           Hardware info:                  	Hardware Accelerator Device not activated
+                      
+                        Number of mesh cells:             	454212
+                        Excitation duration:              	1.42181950e+000 ns 
+                        Calculation time for excitation:  	55 	s
+                        Number of calculated pulse widths:	9.44293 
+                        Steady state accuracy limit:      	-40	dB 
+                        Simulated number of time steps:   	17358 
+                        Maximum number of time steps:     	36764 
+                        Time step width:
+                           without subcycles:             	7.73484177e-004 ns
+                           used:                          	7.73484177e-004 ns
+                      
+                        CAD preparation time:             	1      	s
+                        Matrix calculation time:          	35 	s
+                        Solver setup time:                	5 	s
+                        Solver loop time:                 	402 	s
+                        Solver post processing time:      	1 	s
+                                                          	------------
+                        Total solver time:                	444 	s  ( = 0 h, 7 m, 24 s )
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:44:40  
+                        Adaptive port meshing time:          	0      	s
+                        Total solver time (all cycles):      	444    	s  ( = 0 h, 7 m, 24 s )
+                        solver initialization and clean-up:  	2      	s
+                                                             	------------
+                        Total simulation time:               	446    	s  ( = 0 h, 7 m, 26 s )
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:44:40  Solver finished at: 12:44 PM Thursday, 31. December 2026
+                      
+                      
+                      
+                      ------------------------------------------------------------------------------
+31/Dec/2026 12:44:44  Creating parametric 1D results for Run ID 1
+                      
+                      ------------------------------------------------------------------------------

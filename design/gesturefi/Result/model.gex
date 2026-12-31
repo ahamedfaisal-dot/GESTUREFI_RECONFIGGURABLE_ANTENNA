@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaGeometryFile creator="MatrixCalc" version="20170926">
+  <Components>
+    <Shape name="Components\antenna:feed_narrow" id="1" visible="1" material="PEC" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="1 2 3 4 5 6"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\antenna:feed_wide" id="2" visible="1" material="PEC" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="7 8 9 10 11 12"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\antenna:foam" id="3" visible="1" material="EVA_foam" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="13 14 15 16 17 18"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\antenna:ground" id="4" visible="1" material="PEC" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="19 20 21 22 23 24"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\antenna:patch" id="5" visible="1" material="PEC" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="25 26 27 28 29 30 31 32 33 34 35 36 37 38"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\antenna:sma_flange" id="6" visible="1" material="PEC" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="39 40 41 42 43 44"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\antenna:strip_n_left" id="7" visible="1" material="PEC" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="45 46 47 48 49 50"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\antenna:strip_n_right" id="8" visible="1" material="PEC" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="51 52 53 54 55 56"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\antenna:strip_p_left" id="9" visible="1" material="PEC" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="57 58 59 60 61 62"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\antenna:strip_p_right" id="10" visible="1" material="PEC" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="63 64 65 66 67 68"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+  </Components>
+  <SimulationDomain min="-61.83702850342 -78.7370300293 -18.83702850342" max="58.7370300293 78.7370300293 28.73702812195"/>
+  <Materials>
+    <Material name="air_0" priority="1">
+      <Drawstyle color="1 1 1" linestrength="1" transparency="0"/>
+    </Material>
+    <Material name="PEC" priority="1">
+      <Drawstyle color="1 1 1" linestrength="1" transparency="0"/>
+    </Material>
+    <Material name="EVA_foam" priority="1">
+      <Drawstyle color="1 1 1" linestrength="1" transparency="0"/>
+    </Material>
+  </Materials>
+  <GeometryFile filename="3d.slm" type="slim" subdomain_id=""/>
+  <MeshType type="HEX"/>
+  <Groups/>
+  <HexMesh>
+    <Dimensions nx="94" ny="149" nz="34"/>
+    <MeshPlanesX values="-61.837028625 -58.82713282646 -55.81723702791 -52.80734122937 -49.79744543083 -46.78754963228 -44.53333547652 -44.02222365102 -43.51111182551 -43 -42.5 -42 -41.49982324536 -40.99964649071 -40.49946973607 -38.54980784659 -36.25 -33.95019215341 -32.00053026393 -31.50035350929 -31.00017675464 -30.5 -30.01373249266 -29.52746498533 -29.04119747799 -27.5 -25.95880252201 -25.47253501467 -24.98626750734 -24.5 -24.275 -23.76466169188 -23.25432338375 -22.74398507563 -20.3875 -18.03101492437 -17.52067661625 -17.01033830812 -16.5 -15.99235009506 -15.48470019013 -14.97705028519 -12.75 -10.52294971481 -10.01529980987 -9.507649904936 -9 -8.497737619118 -7.995475238236 -7.493212857354 -5.471010012955 -3.110505006477 -0.7499999999998 1.610505006478 3.971010012955 5.993212857355 6.495475238236 6.997737619118 7.5 8 8.5 9 9.508534260149 10.0170685203 10.52560278045 12.79693952624 15.35731317541 17.91768682459 20.47806047376 22.74939721955 23.2579314797 23.76646573985 24.275 24.5 25.00968670521 25.51937341043 26.02906011564 28.34964047881 30.9498801596 33.5501198404 36.15035952119 38.47093988436 38.98062658957 39.49031329479 40 40.50921791993 41.01843583986 41.52765375979 44.12181741141 47.04485965413 49.96790189685 52.89094413957 55.81398638228 58.737028625"/>
+    <MeshPlanesY values="-78.737028625 -75.82979753042 -72.92256643585 -70.01533534127 -67.10810424669 -64.20087315212 -61.52658762568 -61.01772508378 -60.50886254189 -60 -59.48753291392 -58.97506582784 -58.46259874176 -55.92638183979 -53.22546061326 -50.52453938674 -47.82361816021 -45.28740125824 -44.77493417216 -44.26246708608 -43.75 -43.25 -42.75 -42.25 -41.75 -41.25 -40.7454732587 -40.24094651739 -39.73641977609 -37.76358022391 -37.25905348261 -36.7545267413 -36.25 -35.75 -35.25 -34.75 -34.25 -33.75 -33.25095556217 -32.75191112434 -32.25286668651 -30.74713331349 -30.24808887566 -29.74904443783 -29.25 -28.74662697789 -28.24325395578 -27.73988093367 -25.58787370938 -23.19393685469 -20.8 -18.40606314531 -16.01212629062 -13.86011906633 -13.35674604422 -12.85337302211 -12.35 -12 -11.5 -11 -10.5 -10.08333333333 -9.666666666667 -9.25 -8.79587670179 -8.34175340358 -7.887630105371 -7.362369894629 -6.90824659642 -6.45412329821 -6 -5.54587670179 -5.09175340358 -4.637630105371 -4.112369894629 -3.65824659642 -3.20412329821 -2.75 -2.375 -2 -1.5 -1 -0.5 0 0.35 0.7625 1.175 1.5875 2 2.505676053045 3.01135210609 3.517028159135 5.761533080587 8.22739981044 10.69326654029 13.15913327015 15.625 18.09086672985 20.55673345971 23.02260018956 25.48846691941 27.73297184087 28.23864789391 28.74432394696 29.25 29.7545267413 30.25905348261 30.76358022391 32.73641977609 33.24094651739 33.7454732587 34.25 34.75 35.25 35.75 36.25 36.75 37.2545267413 37.75905348261 38.26358022391 40.23641977609 40.74094651739 41.2454732587 41.75 42.25 42.75 43.25 43.75 44.25 44.76002230878 45.27004461756 45.78006692634 48.20692676658 50.81897558886 53.43102441114 56.04307323342 58.46993307366 58.97995538244 59.48997769122 60 60.50886254189 61.01772508378 61.52658762568 64.20087315212 67.10810424669 70.01533534127 72.92256643585 75.82979753042 78.737028625"/>
+    <MeshPlanesZ values="-18.837028625 -15.92154345426 -13.00605828353 -10.09057311279 -7.175087942056 -4.25960277132 -1.62714544895 -1.118096965967 -0.6090484829833 -0.1 0.3953302067761 0.8906604135522 1.385990620328 2.514009379672 3.009339586448 3.504669793224 4 4.486983347365 4.97396669473 5.460950042095 6.824207325657 8.539049957905 9.02603330527 9.513016652635 10 10.50904848298 11.01809696597 11.52714544895 14.15960277132 17.07508794206 19.99057311279 22.90605828353 25.82154345426 28.737028625"/>
+  </HexMesh>
+</MetaGeometryFile>

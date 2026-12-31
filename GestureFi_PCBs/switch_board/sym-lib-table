@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "gesturefi")(type "KiCad")(uri "${KIPRJMOD}/../lib/gesturefi.kicad_sym")(options "")(descr "GestureFi symbols"))
+)

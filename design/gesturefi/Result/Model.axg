@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CSTAuxiliaryGeometry creator="modeler" version="20170928">
+  <Objects>
+    <Object name="Lumped Elements\D1a" id="1">
+      <FatArrow dimension="10 10 10" direction="1 0 0" material="$WireMaterial$" position="8 36.75 4" short="D1a" text="D1a"/>
+      <LineSet material="$WireMaterial$" points="7.5 36.75 4 8.5 36.75 4" stripped="1"/>
+    </Object>
+    <Object name="Lumped Elements\D1b" id="2">
+      <FatArrow dimension="10 10 10" direction="1 0 0" material="$WireMaterial$" position="8 41.75 4" short="D1b" text="D1b"/>
+      <LineSet material="$WireMaterial$" points="7.5 41.75 4 8.5 41.75 4" stripped="1"/>
+    </Object>
+    <Object name="Lumped Elements\D2a" id="3">
+      <FatArrow dimension="10 10 10" direction="1 0 0" material="$WireMaterial$" position="8 -41.25 4" short="D2a" text="D2a"/>
+      <LineSet material="$WireMaterial$" points="7.5 -41.25 4 8.5 -41.25 4" stripped="1"/>
+    </Object>
+    <Object name="Lumped Elements\D2b" id="4">
+      <FatArrow dimension="10 10 10" direction="1 0 0" material="$WireMaterial$" position="8 -36.25 4" short="D2b" text="D2b"/>
+      <LineSet material="$WireMaterial$" points="7.5 -36.25 4 8.5 -36.25 4" stripped="1"/>
+    </Object>
+    <Object name="Ports\port1" id="5">
+      <Cone dimension="10 10 10" direction="1 0 0" material="$PortMaterial$" position="-42.5 -6 4" short="1" text="1"/>
+      <LineSet material="$WireMaterial$" points="-43 -6 4 -42 -6 4" stripped="1"/>
+    </Object>
+  </Objects>
+  <Materials/>
+</CSTAuxiliaryGeometry>

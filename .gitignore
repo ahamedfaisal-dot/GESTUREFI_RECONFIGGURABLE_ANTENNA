@@ -1,0 +1,11 @@
+# Lock files
+*.lok
+*.lck
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS files
+Thumbs.db
+.DS_Store

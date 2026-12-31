@@ -1,0 +1,21 @@
+[Version]
+2
+[ProjectVersion]
+'# MWS Version: Version 2019.0 - Sep 20 2018 - ACIS 28.0.2 -
+[Author]
+Lenovo
+[Mesh Cells]
+454,212
+[Mesh Type]
+Hexahedral
+[Last Problem Type]
+High Frequency
+[Last Solver Type]
+HF Time Domain
+[Last Solver Type Abb]
+t
+[Results]
+Time Domain: S-Parameter
+[Modeler Unique ID]
+5:gesturefi.cst?36be5357fec0296f8b24f534d92efae8?9458:numberofparameters=31:port=1>mode=1>zre=0>zim=0:::ls?coff?ron?d2?d1?d_pos?d_gap?s_gap_n?s_gap_p?s_w?s_len_n?s_len_p?sma_h?fl_gap?fl_ng?fl_in?fl_l2?fl_w2?fl_l1?fl_w1?yf?cs_w?cs_len?w?l?gy?x_r?t_m?h?tand_foam?er_foam
+[Comment]
